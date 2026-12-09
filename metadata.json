@@ -1,0 +1,8 @@
+{
+  "name": "Cadence Study Planner",
+  "description": "A clean, modern study planner for managing courses, deadlines, and study sessions with local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
